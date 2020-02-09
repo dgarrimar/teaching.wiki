@@ -38,7 +38,7 @@ docker images  # shows images
 docker ps -a   # shows running and stopped containers
 ```
 
-You can review these and other concepts in our [slides](https://docs.google.com/presentation/d/1w9Qsndskr1ll0YxaWqTcK8a5Qm27CYT_jANipIbgQcg/edit?usp=sharing). Make sure that you __clone my GitHub repository__ and move to it. Let's get started!
+You can review these and other concepts in our [slides](https://docs.google.com/presentation/d/1w9Qsndskr1ll0YxaWqTcK8a5Qm27CYT_jANipIbgQcg/edit?usp=sharing). Make sure that you __clone__ [my GitHub repository](https://github.com/dgarrimar/teaching) and move to it. Let's get started!
 
 ## 2. The problem
 
