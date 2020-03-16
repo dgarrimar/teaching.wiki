@@ -60,7 +60,7 @@ LABEL maintainer "you <your_email>" \
       description "your_description"
 
 # Install R (after apt-get update)
-RUN apt-get update && apt-get install -y r-base=3.3.3*
+RUN apt-get update && apt-get install -y r-base
 
 # Install R package 'optparse'
 RUN R -e 'install.packages("optparse", repos = "http://cloud.r-project.org/")'
