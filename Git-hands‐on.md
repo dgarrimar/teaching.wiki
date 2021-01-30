@@ -85,7 +85,7 @@ git add <file>
 
 ___Task 3:___ Add `seqClass.py` to the staging area and check the status of the project. In the output, notice that Git indicates the changes to be committed with `new file: seqClass.py` in green text. Here Git tells us the file was added to the staging area.
 
-___Hint:___ You can use `git add filename1 filename2` to add more than one file to the staging area. To add all the files use `git add *`.
+___Hint:___ You can use `git add <file1> <file2>` to add more than one file to the staging area. To add all the files use `git add *`.
 
 ### git commit
 A commit permanently stores changes from the staging area inside the repository. To commit the changes in your file(s) you can use:
