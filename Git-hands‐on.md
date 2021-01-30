@@ -94,7 +94,7 @@ A commit permanently stores changes from the staging area inside the repository.
 git commit -m "user-defined message"
 ```
 
-If it is the first time that you make a Git commit, __you may be asked to modify some configuration options (see below), please do it as requested.__ 
+If it is the first time that you make a Git commit, you may be asked to modify some configuration options (see below), please do it as requested. 
 
 ```
 *** Please tell me who you are
