@@ -31,7 +31,7 @@ else:
 ```
 
 Imagine that you have written this simple script to determine whether a sequence is RNA or DNA. To use it, you can try:
-```shell
+```
 python seqClass.py -s AGTG
 # The sequence is DNA
 python seqClass.py -s ACGUA
@@ -39,7 +39,7 @@ python seqClass.py -s ACGUA
 ```
 However, you realize it has some flaws that you would like to fix:
 
-```shell
+```
 python seqClass.py -s agtg
 # The sequence is not DNA nor RNA
 python seqClass.py -s UTUT
@@ -55,7 +55,7 @@ We will learn the basics of Git by using it to keep track of the changes done in
 ###  git init 
 
 Now that we have started working on our script, let’s turn the `git_HandsOn` directory into a Git project. We do this using:
-```shell
+```
 git init
 ```
 The word _init_ means _initialize_. The command sets up all the tools Git needs to begin tracking changes made to the project.  
@@ -65,7 +65,7 @@ ___Task 1:___ Initialize an empty Git repo in the `git_HandsOn` folder. Notice t
 ### git status
 As you modify `seqClass.py`, you will be changing the contents of the working directory. You can check the status of those changes with:
  
-```shell
+```
 git status
 ```
 ___Task 2:___ Check the status of the `git_HandsOn` project. In the output, notice the file in red under untracked files. Untracked means that Git sees the file but has not started tracking changes yet.
@@ -77,7 +77,7 @@ ___Hint:___ Review the basic Git workflow in our [slides](https://docs.google.co
 In order for Git to start tracking `seqClass.py`, the file needs to be added to the staging area.
 We can add a file to the staging area with:
 
-```shell 
+``` 
 git add <file>
 ```
 
@@ -88,13 +88,13 @@ ___Hint:___ You can use `git add filename1 filename2` to add more than one file 
 ### git commit
 A commit permanently stores changes from the staging area inside the repository. To commit the changes in your file(s) you can use:
 
-```shell
+```
 git commit -m "user-defined message"
 ```
 
 If it is the first time that you make a Git commit, __you may be asked to modify some configuration options (see below), please do it as requested.__ 
 
-```shell
+```
 *** Please tell me who you are
 
 Run
@@ -142,13 +142,13 @@ else:
 ```
 Notice that now this should work properly:
 
-```shell
+```
 python seqClass.py agtg
 ```
 
 Since the file is tracked, we can check the differences between the working directory and the staging area with:  
 
-```shell
+```
 git diff <file>
 ```
 
@@ -172,7 +172,7 @@ When working on a Git project, sometimes we make changes that we want to get rid
 ### The HEAD commit
 In Git, the commit you are currently on is known as the HEAD commit. In many cases, the most recently made commit is the HEAD commit. To see the HEAD commit, enter:
 
-```shell
+```
 git show HEAD
 ``` 
 
@@ -186,7 +186,7 @@ ___Hint:___ You can actually substitute 'HEAD' by any commit using the first cha
 What if you decided to make a change in your script, but then realized you wanted to discard that change?
 You could rewrite the line how it was originally, but what if you forgot the exact wording? The command:
 
-```shell
+```
 git checkout HEAD <file>
 ```
 will restore the file in your working directory to look exactly as it did when you last made a commit. 
@@ -202,7 +202,7 @@ A much more general use of this command allows you to __check out an old version
 
 What if, before you commit, you accidentally delete an important line from your script? Unthinkingly, you add the file to the staging area. However, you do not want to commit this change! You can unstage that file from the staging area using:
 
-```shell
+```
 git reset HEAD <file>
 ```
 ___Task 8:___ Remove any line from your script. Then, add the changes to the staging area, and undo this action using `git reset`.   
@@ -211,7 +211,7 @@ ___Hint:___ This command resets the file in the staging area to be the same as t
 ### git revert   
 Still, if you carry out a change, stage and commit, and then decide that you do not want this edit anymore, you can still revert the change using
 
-```shell
+```
 git revert HEAD
 ```
 The new commit is an inverse of the last commit. This technicaly _undoes_ the last commit, although it still exists in the history.
@@ -255,7 +255,7 @@ Imagine that you want to add new functionality to `seqClass.py`: you want it to 
 
 ___Task 12:___ Modify `seqClass.py` to add this new feature, by appending the following code to the end of the script:
 
-```shell
+```
 motif=$(echo $2 | tr a-z A-Z)
 if [[ -n $motif ]]; then
   echo -en "Motif search enabled: looking for motif '$motif' in sequence '$seq'... "
@@ -337,7 +337,7 @@ Even if during this course we will work just with one collaborator (that's yours
 ### Create a repository on GitHub
 Create an empty repository in your GitHub account named `git_HandsOn`. Make sure that it is a _public_ repository and _does not_ contain a `README.md`. Make it a remote repository for the local repository you have been working with, using:
 
-```shell
+```
 git remote add origin https://github.com/username/git_HandsOn
 git push -u origin master
 ```
@@ -347,7 +347,7 @@ Notice you should substitute _username_ in the previous command with your actual
 
 When you commit the changes in your file(s), this action takes place in the local repository. However, you often want to update those changes in your remote repository. You can do so with:
 
-```shell
+```
 git push
 ```
 ___Task 17:___ Edit your script to add some comment lines explaining what every piece of code does, stage it and commit. Then push the commits to your remote repository. The changes will be visible at GitHub.
@@ -357,7 +357,7 @@ ___Task 17:___ Edit your script to add some comment lines explaining what every 
 
 Even if we will not deal with collaborative projects during this course, it may happen that you make some commits through the GitHub webpage (yes, you can do it too!). In that case, these commits would be stored in your GitHub repository, but not in your local repository. Thus, you need to update your local repository accordingly using:
 
-```shell
+```
 git pull
 ```
 
@@ -369,7 +369,7 @@ ___Hint:___ If you want to learn more about _Markdown_ language you can have a l
 
 You can get a local copy of other people's public GitHub repositories using:
 
-```shell
+```
 git clone https://github.com/username/repo
 ```
 
