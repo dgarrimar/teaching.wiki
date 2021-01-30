@@ -46,7 +46,7 @@ python seqClass.py -s UTUT
 # The sequence is DNA
 ```
 
-We will learn the basics of Git by using it to keep track of the changes done in this simple bash script. If it is the first time that you use Git, __you may be asked at some point to modify several configuration options, please do it as requested.__
+We will learn the basics of Git by using it to keep track of the changes done in this simple bash script. 
 
 (Before continuing, create also an empty file in the `git_HandsOn` folder named `motifFinder.py` typing `touch motifFinder.py`, we will use it later on)
 
@@ -63,7 +63,7 @@ The word _init_ means _initialize_. The command sets up all the tools Git needs 
 ___Task 1:___ Initialize an empty Git repo in the `git_HandsOn` folder. Notice the message `Initialized empty Git repository in: /path/to/git_hands_on/.git/`. Explore the content of the `.git` folder.  
 
 ### git status
-As you modify `seqClass.sh`, you will be changing the contents of the working directory. You can check the status of those changes with:
+As you modify `seqClass.py`, you will be changing the contents of the working directory. You can check the status of those changes with:
  
 ```shell
 git status
@@ -91,6 +91,8 @@ A commit permanently stores changes from the staging area inside the repository.
 ```shell
 git commit -m "user-defined message"
 ```
+
+(If it is the first time that you make a Git commit, __you may be asked to modify some configuration options, please do it as requested.__ Note that you do not need to specify your _real_ name and e-mail address)
 
 ___Task 4:___ Make your first commit!  
 ___Hint:___ You can add a brief (maximum 50 char) message, in quotes, using the option `-m`. You can use `git status` to make sure there is nothing else to commit.
@@ -138,7 +140,7 @@ git diff <file>
 ```
 
 ___Task 5:___ use this command to check the difference between the working directory and the staging area. 
-Changes to the file are marked with a `+` and are indicated in green. Then commit the changes in `seqClass.sh`.  
+Changes to the file are marked with a `+` and are indicated in green. Then commit the changes in `seqClass.py`.  
 ___Hint:___ Remember you should add the changes to the staging area before _committing_ using `git add <file>`. 
 
 ### git log
@@ -208,7 +210,7 @@ __Hint:__ You will be asked to add a message for this action. Leave the default 
 
 ### git branch
 
-Up to this point, you have worked with a single Git branch called `master`. Git allows us to create branches to experiment with different versions of a project. Imagine you want to add new features to `seqClass.sh`. You could create a new branch and make the changes to that branch only, without affecting the `master` branch.
+Up to this point, you have worked with a single Git branch called `master`. Git allows us to create branches to experiment with different versions of a project. Imagine you want to add new features to `seqClass.py`. You could create a new branch and make the changes to that branch only, without affecting the `master` branch.
 
 You can check on which branch you are using
 
@@ -236,9 +238,9 @@ ___Hint:___ Remember other uses of `git checkout`, such as travelling through th
 
 Once you switch branch, you are able to make commits on `motif` without impact on `master`.
 
-Imagine that you want to add new functionality to `seqClass.sh`: you want it to be able to find simple motifs in our sequences, besides printing the type of molecule (DNA or RNA). 
+Imagine that you want to add new functionality to `seqClass.py`: you want it to be able to find simple motifs in our sequences, besides printing the type of molecule (DNA or RNA). 
 
-___Task 12:___ Modify `seqClass.sh` to add this new feature, by appending the following code to the end of the script:
+___Task 12:___ Modify `seqClass.py` to add this new feature, by appending the following code to the end of the script:
 
 ```shell
 motif=$(echo $2 | tr a-z A-Z)
@@ -257,16 +259,16 @@ stage and commit the changes in branch `motif`.
 You can check that it worked by running, for instance:
 
 ```
-bash seqClass.sh actg
+python seqClass.py actg
 # The sequence is DNA
-bash seqClass.sh actg tg
+python seqClass.py actg tg
 # The sequence is DNA
 # Motif search enabled: looking for motif 'TG' in sequence 'ACTG'... FOUND
 ```
 
 ### git merge
 
-As you believe that this new feature of `seqClass.sh` is very useful, you aim to update `master` with the changes you made to `motif`. `motif` would be the _giver_ branch (it provides the changes) and `master` the _receiver_ branch (it accepts those changes). You can do using it using
+As you believe that this new feature of `seqClass.py` is very useful, you aim to update `master` with the changes you made to `motif`. `motif` would be the _giver_ branch (it provides the changes) and `master` the _receiver_ branch (it accepts those changes). You can do using it using
 
 ```
 git merge <branch name>
@@ -277,24 +279,24 @@ ___Hint:___ Notice the output: The merge is a _fast forward_, as there is a _lin
 
 However, imagine that before merging the `motif` branch, you made some changes in `master`. To simulate this scenario, let's introduce changes in both branches.
 
-___Task 13:___ In the `master` branch, modify the message that `seqClass.sh` prints when it __finds__ the motif, add and commit the changes. Then, switch to the `motif` branch and modify the message that `seqClass.sh` prints when it __does not find__ the motif, add and commit the changes. Finally, merge the `motif` branch back into `master`.  
+___Task 13:___ In the `master` branch, modify the message that `seqClass.py` prints when it __finds__ the motif, add and commit the changes. Then, switch to the `motif` branch and modify the message that `seqClass.py` prints when it __does not find__ the motif, add and commit the changes. Finally, merge the `motif` branch back into `master`.  
 
 ___Hint:___ Notice this is a 3-way merge: there is not a linear path and therefore a dedicated commit will be used to join the two histories. 
 
 But what would happen if we modify exactly the same line in both branches and then try to merge them?
 
-___Task 14:___  Repeat the previous task but modifying in both cases the message that `seqClass.sh` prints when it __finds__ the motif.  
+___Task 14:___  Repeat the previous task but modifying in both cases the message that `seqClass.py` prints when it __finds__ the motif.  
 
 ___Hint:___ When merging, you should get the following error:
 
 ```
-CONFLICT (content): Merge conflict in seqClass.sh
+CONFLICT (content): Merge conflict in seqClass.py
 Automatic merge failed; fix conflicts and then commit the result.
 ```
 
 You have made commits on separate branches that alter the same line in conflicting ways. Now, when you try to merge `motif` into `master`, Git does not know which version of the file to keep! This is called ___merge conflict___, and should be resolved manually. 
 
-In the text editor, look at `seqClass.sh`. Git uses markings to indicate the HEAD (`master`) version of the file and the `motif` version of the file, like this:
+In the text editor, look at `seqClass.py`. Git uses markings to indicate the HEAD (`master`) version of the file and the `motif` version of the file, like this:
 
 ```
 <<<<<<< HEAD 
@@ -346,7 +348,7 @@ Even if we will not deal with collaborative projects during this course, it may 
 git pull
 ```
 
-___Task 18:___ Through the GitHub webpage, add a README.md file explaining the usage of the script `seqClass.sh` and commit. It can contain just a line, or something more elaborated. Then, `pull` the commit to your local repository.
+___Task 18:___ Through the GitHub webpage, add a README.md file explaining the usage of the script `seqClass.py` and commit. It can contain just a line, or something more elaborated. Then, `pull` the commit to your local repository.
 
 ___Hint:___ If you want to learn more about _Markdown_ language you can have a look at this [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). Notice that you would not be able able to push any change made at local level before pulling the changes from your GitHub repo.
 
@@ -365,7 +367,7 @@ ___Task 20:___ Clone `ggsashimi` repository from `guigolab`.
 
 ___Exercise 1:___ 
 - Make a new branch called `fix` and move to it.
-- Fix the `seqClass.sh` script so that it is able to classify correctly any RNA or DNA sequence.
+- Fix the `seqClass.py` script so that it is able to classify correctly any RNA or DNA sequence.
 - Merge the `fix` branch back to `master`.
 - Make sure you add comments to explain your changes.
 - Stage and commit the changes on `master` in your local repository.
