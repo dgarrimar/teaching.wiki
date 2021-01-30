@@ -4,7 +4,7 @@
 **[2. Basics of Docker](#basics-of-docker)**<br>
 
 
-## 1. OS and software pre-requisites <a name="os-and-software-prerequisites"></a><br>
+## OS and software pre-requisites <a name="os-and-software-prerequisites"></a><br>
 ### OS
 Make sure your OS fulfills the following requisites:
 - Linux (Ubuntu >= 16.04, __64-bit__)
