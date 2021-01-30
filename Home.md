@@ -1,27 +1,28 @@
 ### Table of Contents
-**[1. OS and software prerequisites](#os-and-software-prerequisites)**<br>
-**[2. Basics of Git and Github](#basics-of-git-and-github)**<br>
-**[3. Basics of Docker](#basics-of-docker)**<br>
+**[OS and software prerequisites](#os-and-software-prerequisites)**<br>
+**[1. Basics of Git and Github](#basics-of-git-and-github)**<br>
+**[2. Basics of Docker](#basics-of-docker)**<br>
 
 
 ## 1. OS and software pre-requisites <a name="os-and-software-prerequisites"></a><br>
-### 1.1. OS
+### OS
 Make sure your OS fulfills the following requisites:
-- Linux (Ubuntu >=Trusty/14.04, __64-bit__)
-- Mac (OS X El Capitán >=10.11)
-- Windows 7/8/10
+- Linux (Ubuntu >= 16.04, __64-bit__)
+- Mac OS >= 10.14
+- Windows 10
 
-### 1.2. Bash/Docker
+### Bash/Docker
 #### Linux and Mac
 The Bash shell is available on Linux and Mac OS. Read the documentation at Docker website to install [Docker for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/) or [Docker for Mac](https://docs.docker.com/docker-for-mac/install/).
 #### Windows
-Use [VirtualBox](https://www.virtualbox.org/) or [VMWare player](https://www.vmware.com/es/products/workstation-player.html) to import this [virtual machine](https://public-docs.crg.es/rguigo/Data/dgarrido/ubuntu18withDocker.zip) with `Ubuntu 18.04` and Docker pre-installed. Follow the instructions provided [here](https://public-docs.crg.es/rguigo/Data/dgarrido/instructionsUbuntuVMwithDocker.pdf).
+_Option 1 (recommended):_ Install the Windows Subsystem for Linux (WSL 2). This allows to run a GNU/Linux environment, including most command-line tools, utilities, and applications, directly on Windows, without the overhead of a traditional virtual machine or dual-boot setup. Follow the instructions provided [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Then, install [Docker for Windows](https://docs.docker.com/docker-for-windows/install/). Make sure that the [Docker WSL 2 backend](https://docs.docker.com/docker-for-windows/wsl/) is active.
 
+_Option 2:_ Alternatively, you can use [VirtualBox](https://www.virtualbox.org/) or [VMWare player](https://www.vmware.com/es/products/workstation-player.html) to import this [virtual machine](https://public-docs.crg.es/rguigo/Data/dgarrido/ubuntu20withDocker.zip) with Ubuntu 20.04 and Docker pre-installed. Follow the instructions provided [here](https://public-docs.crg.es/rguigo/Data/dgarrido/instructionsUbuntuVMwithDocker.pdf).
 
-## 2. Basics of Git and GitHub<a name="basics-of-git-and-github"></a><br>
+## 1. Basics of Git and GitHub<a name="basics-of-git-and-github"></a><br>
 Git is a version control system that enables tracking changes in computer files and coordinating the work on these files among multiple collaborators. GitHub is a web-based hosting service for version control using Git. Learn the basics about them on our [slides](https://docs.google.com/presentation/d/1NSdcUfEMoIstWBQibAjilGwoFR3n82w6DtPn-6iJUYk/edit?usp=sharing) and [hands-on](https://github.com/dgarrimar/teaching/wiki/Git-hands%E2%80%90on).
 
-## 3. Basics of Docker<a name="basics-of-docker"></a><br>
+## 2. Basics of Docker<a name="basics-of-docker"></a><br>
 Docker is a software that performs operating-system-level virtualization _aka_ containerization. This is an advanced topic and we will only cover the most basic concepts and usage. You can find here our [slides](https://docs.google.com/presentation/d/1w9Qsndskr1ll0YxaWqTcK8a5Qm27CYT_jANipIbgQcg/edit?usp=sharing) and [hands-on](https://github.com/dgarrimar/teaching/wiki/Docker-hands‐on).
 
 
