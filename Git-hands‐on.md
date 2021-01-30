@@ -30,6 +30,8 @@ else:
     print ('The sequence is not DNA nor RNA')
 ```
 
+(Ensure that you have istalled python3 and that the `python` command points to it by typing `python --version`. Otherwise run `sudo apt install python3` followed by `sudo apt install python-is-python3`)
+
 Imagine that you have written this simple script to determine whether a sequence is RNA or DNA. To use it, you can try:
 
 ```shell
