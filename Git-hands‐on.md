@@ -195,8 +195,8 @@ git checkout HEAD <file>
 ```
 will restore the file in your working directory to look exactly as it did when you last made a commit. 
 
-___Task 7:___ Edit your script to modify the message it prints when the sequence is not RNA nor DNA. Then, undo it using `git checkout`.   
-__Hint:__ You can actually substitute HEAD by any commit using the first characters of its SHA.   
+___Task 7:___ Edit your script to modify the message it prints when the sequence is not RNA nor DNA. Monitor the change using `git status`. Then, undo it using `git checkout`.   
+__Hint:__ You can actually substitute HEAD by any commit using the first characters of its SHA.
 
 At this stage, you may also find useful commands such as `git rm` or `git clean` (review our [slides]()).
 
