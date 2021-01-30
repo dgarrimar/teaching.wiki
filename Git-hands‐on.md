@@ -393,4 +393,4 @@ ___Exercise 1:___
 - Make sure you add comments to explain your changes.
 - Stage and commit the changes on `master` in your local repository.
 - Push your commits on `master` to your GitHub repository. 
-- ___Extra:___ stage, commit and push your changes in the `fix` branch to your GitHub repository. 
+- Stage, commit and push your changes in the `fix` branch to your GitHub repository. 
