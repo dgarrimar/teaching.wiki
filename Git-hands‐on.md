@@ -74,7 +74,7 @@ git status
 ```
 ___Task 2:___ Check the status of the `git_HandsOn` project. In the output, notice the file in red under _untracked_ files. _Untracked_ means that Git sees the file but has not started tracking changes yet.
 
-___Hint:___ Review the basic Git workflow in our [slides]()!  
+___Hint:___ Review the basic Git workflow in our [slides](https://docs.google.com/presentation/d/1NSdcUfEMoIstWBQibAjilGwoFR3n82w6DtPn-6iJUYk/edit?usp=sharing)!  
 
 ### git add
 
@@ -198,7 +198,7 @@ will restore the file in your working directory to look exactly as it did when y
 ___Task 7:___ Edit your script to modify the message it prints when the sequence is not RNA nor DNA. Monitor the change using `git status`. Then, undo it using `git checkout`.   
 __Hint:__ You can actually substitute HEAD by any commit using the first characters of its SHA.
 
-At this stage, you may also find useful commands such as `git rm` or `git clean` (review our [slides]()).
+At this stage, you may also find useful commands such as `git rm` or `git clean` (review our [slides](https://docs.google.com/presentation/d/1NSdcUfEMoIstWBQibAjilGwoFR3n82w6DtPn-6iJUYk/edit?usp=sharing)).
 
 A much more general use of this command allows you to __check out an old version__ of your working directory (`git checkout <SHA>`) or a file (`git checkout <SHA> <file>`). You can return to `master` using `git checkout master`. Try it!
  
@@ -221,7 +221,7 @@ git revert HEAD
 The new commit is an inverse of the last commit. This technicaly _undoes_ the last commit, although it still exists in the history.
 
 ___Task 9:___ Edit your script to modify the help message, stage it and commit. Then use `git revert` to _undo_ your commit.  
-__Hint:__ You will be asked to add a message for this action. Leave the default message and close the editor. You can use `git log` to check that `git revert` worked properly. Note that `git revert` __does__ discard file changes from the working directory. (You can actually revert any commit using its SHA). Remember that you can also use `git reset` to remove the last commit (see our [slides]()). Which is the difference from git revert? Additionally, you can fix a commit using `git commit -amend` (see our [slides]()).
+__Hint:__ You will be asked to add a message for this action. Leave the default message and close the editor. You can use `git log` to check that `git revert` worked properly. Note that `git revert` __does__ discard file changes from the working directory. (You can actually revert any commit using its SHA). Remember that you can also use `git reset` to remove the last commit (see our [slides](https://docs.google.com/presentation/d/1NSdcUfEMoIstWBQibAjilGwoFR3n82w6DtPn-6iJUYk/edit?usp=sharing)). Which is the difference from git revert? Additionally, you can fix a commit using `git commit -amend` (see our [slides](https://docs.google.com/presentation/d/1NSdcUfEMoIstWBQibAjilGwoFR3n82w6DtPn-6iJUYk/edit?usp=sharing)).
 
 ## 4. Branching
 
