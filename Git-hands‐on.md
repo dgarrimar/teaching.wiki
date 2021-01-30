@@ -1,44 +1,54 @@
 ## 1. Hello Git
 
-Git is a software that allows you to keep track of changes made to a project over time. Git works by recording the changes you make to a project, storing those changes, then allowing you to reference them as needed. Probably you have it already installed, otherwise just follow these [steps](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+Git is a software that allows you to keep track of changes made to a project over time. Git works by recording the changes you make to a project, storing those changes, then allowing you to reference them as needed. Probably you have it already installed (check it via `git --version`), otherwise just follow these [steps](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
-Let's create a folder called `git_HandsOn` and move to it. Then, you can use your favourite text editor (I would use `nano`) to create a bash script called `seqClass.sh` with the following content: 
+Let's create a folder called `git_HandsOn` and move to it. Then, you can use your favourite text editor (e.g. `nano` or `vim`) to create a python3 script called `seqClass.py` with the following content: 
 
-```shell
-#!/bin/bash
-seq=$1
-if [[ $seq =~ ^[ACGTU]+$ ]]; then
-  if [[ $seq =~ T ]]; then
-    echo "The sequence is DNA"
-  elif [[ $seq =~ U ]]; then
-    echo "The sequence is RNA"
-  else
-    echo "The sequence can be DNA or RNA"
-  fi
-else
-  echo "The sequence is not DNA nor RNA"
-fi
+```python
+#!/usr/bin/env python
+
+import sys, re
+from argparse import ArgumentParser
+
+parser = ArgumentParser(description = 'Classify a sequence as DNA or RNA')
+parser.add_argument("-s", "--seq", type = str, required = True, help = "Input sequence")
+
+if len(sys.argv) == 1:
+    parser.print_help()
+    sys.exit(1)
+
+args = parser.parse_args()
+
+if re.search('^[ACGTU]+$', args.seq):
+    if re.search('T', args.seq):
+        print ('The sequence is DNA')
+    elif re.search('U', args.seq):
+        print ('The sequence is RNA')
+    else:
+        print ('The sequence can be DNA or RNA')
+else:
+    print ('The sequence is not DNA nor RNA')
 ```
 
 Imagine that you have written this simple script to determine whether a sequence is RNA or DNA. To use it, you can try:
 ```shell
-bash seqClass.sh AGTG
+python seqClass.py -s AGTG
 # The sequence is DNA
-bash seqClass.sh ACGUA
+python seqClass.py -s ACGUA
 # The sequence is RNA
 ```
 However, you realize it has some flaws that you would like to fix:
 
 ```shell
-bash seqClass.sh agtg
+python seqClass.py -s agtg
 # The sequence is not DNA nor RNA
-bash seqClass.sh UTUT
+python seqClass.py -s UTUT
 # The sequence is DNA
 ```
 
 We will learn the basics of Git by using it to keep track of the changes done in this simple bash script. If it is the first time that you use Git, __you may be asked at some point to modify several configuration options, please do it as requested.__
 
-(Before continuing, create also an empty file in the `git_HandsOn` folder named `motifFinder.sh` typing `touch motifFinder.sh`, we will use it later on)
+(Before continuing, create also an empty file in the `git_HandsOn` folder named `motifFinder.py` typing `touch motifFinder.py`, we will use it later on)
 
 ## 2. Basic Git workflow
 
@@ -50,7 +60,7 @@ git init
 ```
 The word _init_ means _initialize_. The command sets up all the tools Git needs to begin tracking changes made to the project.  
 
-___Task 1:___ Initialize an empty Git repo in the `git_HandsOn` folder. Notice the message `Initialized empty Git repository in: /path/to/git_hands_on/.git/`  
+___Task 1:___ Initialize an empty Git repo in the `git_HandsOn` folder. Notice the message `Initialized empty Git repository in: /path/to/git_hands_on/.git/`. Explore the content of the `.git` folder.  
 
 ### git status
 As you modify `seqClass.sh`, you will be changing the contents of the working directory. You can check the status of those changes with:
@@ -64,14 +74,14 @@ ___Hint:___ Review the basic Git workflow in our [slides](https://docs.google.co
 
 ### git add
 
-In order for Git to start tracking `seqClass.sh`, the file needs to be added to the staging area.
+In order for Git to start tracking `seqClass.py`, the file needs to be added to the staging area.
 We can add a file to the staging area with:
 
 ```shell 
 git add <file>
 ```
 
-___Task 3:___ Add `seqClass.sh` to the staging area and check the status of the project. In the output, notice that Git indicates the changes to be committed with `new file: seqClass.sh` in green text. Here Git tells us the file was added to the staging area.
+___Task 3:___ Add `seqClass.py` to the staging area and check the status of the project. In the output, notice that Git indicates the changes to be committed with `new file: seqClass.py` in green text. Here Git tells us the file was added to the staging area.
 
 ___Hint:___ You can use `git add filename1 filename2` to add more than one file to the staging area. To add all the files use `git add *`.
 
@@ -87,28 +97,38 @@ ___Hint:___ You can add a brief (maximum 50 char) message, in quotes, using the 
 
 ### git diff
 
-Remember that we wanted fix some flaws in our script. Among them, it does not deal with lower-case sequences. Let's fix it by converting to upper-case the input sequence. Now the script should look like:
+Remember that we wanted fix some flaws in our script. Among them, it seems not to deal well with lower-case sequences. Let's fix it by converting to upper-case the input sequence. Now the script should look like:
 
-```shell
-#!/bin/bash
-seq=$1
-seq=$(echo $seq | tr a-z A-Z)  # Note we just added this line
-if [[ $seq =~ ^[ACGTU]+$ ]]; then
-  if [[ $seq =~ T ]]; then
-    echo "The sequence is DNA"
-  elif [[ $seq =~ U ]]; then
-    echo "The sequence is RNA"
-  else
-    echo "The sequence can be DNA or RNA"
-  fi
-else
-  echo "The sequence is not DNA nor RNA"
-fi
+```python
+#!/usr/bin/env python
+
+import sys, re
+from argparse import ArgumentParser
+
+parser = ArgumentParser(description = 'Classify a sequence as DNA or RNA')
+parser.add_argument("-s", "--seq", type = str, required = True, help = "Input sequence")
+
+if len(sys.argv) == 1:
+    parser.print_help()
+    sys.exit(1)
+
+args = parser.parse_args()
+
+args.seq = args.seq.upper()                 # Note we just added this line
+if re.search('^[ACGTU]+$', args.seq):
+    if re.search('T', args.seq):
+        print ('The sequence is DNA')
+    elif re.search('U', args.seq):
+        print ('The sequence is RNA')
+    else:
+        print ('The sequence can be DNA or RNA')
+else:
+    print ('The sequence is not DNA nor RNA')
 ```
 Notice that now this should work properly:
 
 ```shell
-bash seqClass.sh agtg
+python seqClass.py agtg
 ```
 
 Since the file is tracked, we can check the differences between the working directory and the staging area with:  
