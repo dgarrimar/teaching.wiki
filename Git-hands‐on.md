@@ -70,7 +70,7 @@ As you modify `seqClass.py`, you will be changing the contents of the working di
 ```shell
 git status
 ```
-___Task 2:___ Check the status of the `git_HandsOn` project. In the output, notice the file in red under untracked files. Untracked means that Git sees the file but has not started tracking changes yet.
+___Task 2:___ Check the status of the `git_HandsOn` project. In the output, notice the file in red under _untracked_ files. _Untracked_ means that Git sees the file but has not started tracking changes yet.
 
 ___Hint:___ Review the basic Git workflow in our [slides](https://docs.google.com/presentation/d/1wF5B7NM4yvODBSBoyQTl0KRItz0IUrOuJMB2gXW5Rnk/edit?usp=sharing)!  
 
