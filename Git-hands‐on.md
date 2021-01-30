@@ -92,7 +92,20 @@ A commit permanently stores changes from the staging area inside the repository.
 git commit -m "user-defined message"
 ```
 
-(If it is the first time that you make a Git commit, __you may be asked to modify some configuration options, please do it as requested.__ Note that you do not need to specify your _real_ name and e-mail address)
+If it is the first time that you make a Git commit, __you may be asked to modify some configuration options (see below), please do it as requested.__ 
+
+```shell
+*** Please tell me who you are
+
+Run
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+```
+
+Note that you do not need to specify your _real_ name and e-mail address.
 
 ___Task 4:___ Make your first commit!  
 ___Hint:___ You can add a brief (maximum 50 char) message, in quotes, using the option `-m`. You can use `git status` to make sure there is nothing else to commit.
