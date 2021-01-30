@@ -145,7 +145,7 @@ else:
 Notice that now this should work properly:
 
 ```shell
-python seqClass.py agtg
+python seqClass.py -s agtg
 ```
 
 Since the file is tracked, we can check the differences between the working directory and the staging area with:  
@@ -274,9 +274,9 @@ stage and commit the changes in branch `motif`.
 You can check that it worked by running, for instance:
 
 ```shell
-python seqClass.py actg
+python seqClass.py -s actg
 # The sequence is DNA
-python seqClass.py actg tg
+python seqClass.py -s actg -m tg
 # The sequence is DNA
 # Motif search enabled: looking for motif 'TG' in sequence 'ACTG'... FOUND
 ```
