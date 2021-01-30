@@ -221,7 +221,7 @@ git revert HEAD
 The new commit is an inverse of the last commit. This technicaly _undoes_ the last commit, although it still exists in the history.
 
 ___Task 9:___ Edit your script to modify the help message, stage it and commit. Then use `git revert` to _undo_ your commit.  
-__Hint:__ You will be asked to add a message for this action. Leave the default message and close the editor. You can use `git log` to check that `git revert` worked properly. Note that `git revert` __does__ discard file changes from the working directory. (You can actually revert any commit using its SHA). Remember that you can also use `git reset` to remove the last commit (see our [slides](https://docs.google.com/presentation/d/1NSdcUfEMoIstWBQibAjilGwoFR3n82w6DtPn-6iJUYk/edit?usp=sharing)). Which is the difference from git revert? Additionally, you can fix a commit using `git commit -amend` (see our [slides](https://docs.google.com/presentation/d/1NSdcUfEMoIstWBQibAjilGwoFR3n82w6DtPn-6iJUYk/edit?usp=sharing)).
+__Hint:__ You will be asked to add a message for this action. __Leave the default message and close the editor.__ You can use `git log` to check that `git revert` worked properly. Note that `git revert` __does__ discard file changes from the working directory. (You can actually revert any commit using its SHA). Remember that you can also use `git reset` to remove the last commit (see our [slides](https://docs.google.com/presentation/d/1NSdcUfEMoIstWBQibAjilGwoFR3n82w6DtPn-6iJUYk/edit?usp=sharing)). Which is the difference from git revert? Additionally, you can fix a commit using `git commit -amend` (see our [slides](https://docs.google.com/presentation/d/1NSdcUfEMoIstWBQibAjilGwoFR3n82w6DtPn-6iJUYk/edit?usp=sharing)).
 
 ## 4. Branching
 
@@ -260,18 +260,22 @@ Imagine that you want to add new functionality to `seqClass.py`: you want it to 
 ___Task 12:___ Modify `seqClass.py` to add this new feature, by appending the following code to the end of the script:
 
 ```
-motif=$(echo $2 | tr a-z A-Z)
-if [[ -n $motif ]]; then
-  echo -en "Motif search enabled: looking for motif '$motif' in sequence '$seq'... "
-  if [[ $seq =~ $motif ]]; then
-    echo "FOUND"
-  else
-    echo "NOT FOUND"
-  fi
-fi
+if args.motif:
+  args.motif = args.motif.upper()
+  print(f'Motif search enabled: looking for motif "{args.motif}" in sequence "{args.seq}"... ', end = '')
+  if re.match(args.motif, args.seq):
+    print("FOUND")
+  else:
+    print("NOT FOUND")
 ```
 
-stage and commit the changes in branch `motif`.
+Add also a new `parser.add_argument` line below the existing one parsing the sequence argument:
+
+```
+parser.add_argument("-m", "--motif", type = str, required = False, help = "Motif")
+```
+
+Stage and commit the changes in branch `motif`.
 
 You can check that it worked by running, for instance:
 
