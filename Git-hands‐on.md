@@ -51,8 +51,6 @@ python seqClass.py -s UTUT
 
 We will learn the basics of Git by using it to keep track of the changes done in this simple bash script. 
 
-(Before continuing, create also an empty file in the `git_HandsOn` folder named `motifFinder.py` typing `touch motifFinder.py`, we will use it later on)
-
 ## 2. Basic Git workflow
 
 ###  git init 
@@ -394,3 +392,4 @@ ___Exercise 1:___
 - Stage and commit the changes on `master` in your local repository.
 - Push your commits on `master` to your GitHub repository. 
 - Stage, commit and push your changes in the `fix` branch to your GitHub repository. 
+- ___Extra:___ Together with a classmate, collaborate using git and GitHub to create and modify a python script that computes, given a DNA or RNA sequence, the percentage of each nucleotide.
