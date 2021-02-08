@@ -185,4 +185,4 @@ ___Task 11:___ Search DockerHub for images with the keyword `ggsashimi`, and pul
 ## 6. Exercises
 
 ___Exercise 1:___
-- Build a Docker image for able to run the `seqClass.py` script written in the [Git hands-on](https://github.com/dgarrimar/teaching/wiki/Git-hands%E2%80%90on) and upload it to DockerHub. 
+- Build a Docker image to run the `seqClass.py` script written in the [Git hands-on](https://github.com/dgarrimar/teaching/wiki/Git-hands%E2%80%90on) and upload it to DockerHub. 
