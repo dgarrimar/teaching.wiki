@@ -98,7 +98,7 @@ ___Task 4:___ Run the container interactively. What's inside? Check the path of 
 
 Easy, right? Now lets try to run our own script!
 
-___Task 5:___ Run `script.R --help` inside the container. ___Hint:___ Note that you need to grant execution permissions to `script.R` and add the `scripts` folder to the `PATH` environment variable. 
+___Task 5:___ Run `script.R --help` inside the container. ___Hint:___ Note that you need to grant execution permissions to `script.R` and add the `scripts` folder to the `PATH` environment variable, e.g. `chmod 755 scripts/script.R && export PATH=$PATH:scripts`.
 
 Again, when exiting the container these changes will be lost. But how to make them permanent? Just modify your `Dockerfile` and re-build your image!
 
