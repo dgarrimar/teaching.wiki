@@ -185,4 +185,4 @@ ___Task 11:___ Search DockerHub for images with the keyword `ggsashimi`, and pul
 ## 6. Exercises
 
 ___Exercise 1:___
-- Build a Docker image for your favourite tool in bioinformatics and upload it to DockerHub.
+- Build a Docker image for able to run the `seqClass.py` script written during the [Git hands-on]() and upload it to DockerHub. 
