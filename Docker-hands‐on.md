@@ -114,7 +114,7 @@ ___Task 6:___ Include the previous statements in your Dockerfile and build again
 
 You can use `docker history <image>`, where `<image>` is the actual name of your image, to check the different commands that have been run to build the image. Also, remember that you can see all your containers by typing `docker ps -a`.
 
-Until now we have got used to the main docker commands, however, we have not yet run our script! 
+Until now we have got used to the main docker commands, however, we have not run our script yet! 
 
 ___Task 7:___ Run a container interactively from your image. Then, use R to write a file with a single column of ~1000 numbers, with the format shown below. This will be the input file for your script. Finally, run `script.R` and redirect the STDOUT to a file named  `summary.txt`. ___Hint:___ If you enable the option `--verbose`, `script.R` will also print to the STDOUT the R version installed within the container. 
 
