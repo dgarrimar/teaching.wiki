@@ -162,7 +162,7 @@ docker run -i -t -v <volume>:/magicfolder <image>
 
 At this point you already know how to store the files generated within the container into a volume stored in the host. Well done! However, how to use data from the host as input for our software within the container?. One option is to use _bind mounts_. Using them, we can also easily recover the output files.
 
-___Task 9:___ Employ a bind mount to use `data/normal.txt` as input for `script.R` within the container. Save the output files (PDF + redirected STDOUT) in the target folder. __Do it in a non-interactive manner__, that is, without the `-i` and `-t` options. ___Hint:___ Substitute the source (`<path/to/bind_mount/host>`) and target (`<path/to/bind_mount/container>`) paths by the proper ones in host and container. They may be even the same! You will also find useful the `-w` option to set the working directory within the container.
+___Task 9:___ Employ a bind mount to use `data/normal.txt` as input for `script.R` within the container. Save the output files (PDF + redirected STDOUT) in the target folder. __Do it in a non-interactive manner__, that is, without the `-i` and `-t` options. ___Hint:___ Substitute the source (`<path/to/bind_mount/host>`) and target (`<path/to/bind_mount/container>`) paths by the proper ones in host and container. They may be even the same! You will also find useful the `-w` option to set the working directory within the container, as well as the `$PWD` environment variable.
 
 ```
 docker run -v <path/to/bind_mount/host>:<path/to/bind_mount/container> -w <working_dir> <image>
