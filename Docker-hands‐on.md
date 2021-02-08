@@ -98,19 +98,19 @@ ___Task 4:___ Run the container interactively. What's inside? Check the path of 
 
 Easy, right? Now lets try to run our own script!
 
-___Task 5:___ Run `script.R --help` inside the container. ___Hint:___ Note that you need to grant execution permissions to `script.R` and add the `scripts` folder to the `PATH` environment variable, i.e. `chmod 755 scripts/script.R && export PATH=$PATH:scripts`.
+___Task 5:___ Run `script.R --help` inside the container. ___Hint:___ Note that you need to grant execution permissions to `script.R` and add the `scripts` folder to the `PATH` environment variable:
 
-Again, when exiting the container these changes will be lost. But how to make them permanent? Just modify your `Dockerfile` and re-build your image!
-
-___Task 6:___ Include the following statements in your Dockerfile and build again your image. This will make `script.R` executable and accessible from any location within the container. Then, run again the `script.R --help` command within a container in a non-interactive way, naming the container as you prefer.  ___Hint:___ Note the previous build steps are _cached_. You can add a name to your container using the option `--name`.
-
-``` Dockerfile
+```
 # Give execution permissions to script.R
 RUN chmod +x /scripts/script.R
 
 # Add /scripts folder to the PATH environment variable
 ENV PATH="$PATH:/scripts"           
 ```
+
+Again, when exiting the container these changes will be lost. But how to make them permanent? Just modify your `Dockerfile` and re-build your image!
+
+___Task 6:___ Include the previous statements in your Dockerfile and build again your image. This will make `script.R` executable and accessible from any location within the container. Then, run again the `script.R --help` command within a container __in a non-interactive manner__, naming the container as you prefer.  ___Hint:___ Note the previous build steps are _cached_. You can add a name to your container using the option `--name`.
 
 You can use `docker history <image>`, where `<image>` is the actual name of your image, to check the different commands that have been run to build the image. Also, remember that you can see all your containers by typing `docker ps -a`.
 
