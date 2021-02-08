@@ -120,7 +120,7 @@ You can use `docker history <image>`, where `<image>` is the actual name of your
 
 Until now we have got used to the main docker commands, however, we have not run our script yet! 
 
-___Task 7:___ Run a container interactively from your image. Then, __use R inside the container__ to write a file with a single column of ~1000 numbers, with the format shown below. This will be the input file for your script. Finally, run `script.R` and redirect the STDOUT to a file named  `summary.txt`. ___Hint:___ If you enable the option `--verbose`, `script.R` will also print to the STDOUT the R version installed within the container. To generate the numbers, you can use the R functions `rnorm` and `write.table`. 
+___Task 7:___ Run a container interactively from your image. Then, __use R inside the container__ to write a file with a single column of ~1000 numbers, with the format shown below. This will be the input file for your script. Finally, run `script.R` and redirect the STDOUT to a file named  `summary.txt`. ___Hint:___ If you enable the option `--verbose`, `script.R` will also print to the STDOUT the R version installed within the container. To generate the numbers, you can use the R functions `rnorm` and `write.table`. Note that the output file name should include the `.pdf` suffix.
 
 ```
 -0.518790021063055
