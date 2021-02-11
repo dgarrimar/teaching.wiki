@@ -2,7 +2,7 @@
 **[OS and software prerequisites](#os-and-software-prerequisites)**<br>
 **[1. Basics of Git and Github](#basics-of-git-and-github)**<br>
 **[2. Basics of Docker](#basics-of-docker)**<br>
-
+**[3. Basics of Nextflow](#basics-of-nextflow)**<br>
 
 ## OS and software pre-requisites <a name="os-and-software-prerequisites"></a><br>
 ### OS
@@ -26,6 +26,9 @@ Git is a version control system that enables tracking changes in computer files 
 
 ## 2. Basics of Docker<a name="basics-of-docker"></a><br>
 Docker is a software that performs operating-system-level virtualization _aka_ containerization. This is an advanced topic and we will only cover the most basic concepts and usage. You can find here our [slides](https://docs.google.com/presentation/d/1w9Qsndskr1ll0YxaWqTcK8a5Qm27CYT_jANipIbgQcg/edit?usp=sharing) and [hands-on](https://github.com/dgarrimar/teaching/wiki/Docker-hands‐on).
+
+## 3. Basics of Nextflow<a name="basics-of-nextflow"></a><br>
+[Nextflow](https://www.nextflow.io) is a DSL that allows the adaptation of pipelines written in the most common scripting languages (e.g. bash, python, R) to build scalable and reproducible scientific workflows. It simplifies the implementation of complex parallel and reactive workflows on clouds and clusters. Rather than providing a comprehensive description of the Nextflow DSL and its functionality, we will just give a brief [overview]() on how to use it to run publicly available bioinformatic pipelines.
 
 
 
