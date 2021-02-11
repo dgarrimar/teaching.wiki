@@ -20,8 +20,6 @@ _Option 1 (highly recommended):_ Install the Windows Subsystem for Linux (WSL 2)
 
 _Option 2:_ Alternatively, you can use [VirtualBox](https://www.virtualbox.org/) or [VMware Workstation Player](https://www.vmware.com/es/products/workstation-player.html) to import this [virtual machine](https://public-docs.crg.es/rguigo/Data/dgarrido/Ubuntu20withDocker.ova) with Ubuntu 20.04, Docker and Nextflow pre-installed. Follow the instructions provided [here](https://public-docs.crg.es/rguigo/Data/dgarrido/instructionsUbuntuVMwithDocker.pdf).
 
-### Nextflow
-
 
 ## 1. Basics of Git and GitHub<a name="basics-of-git-and-github"></a><br>
 Git is a version control system that enables tracking changes in computer files and coordinating the work on these files among multiple collaborators. GitHub is a web-based hosting service for version control using Git. Learn the basics about them on our [slides](https://docs.google.com/presentation/d/1NSdcUfEMoIstWBQibAjilGwoFR3n82w6DtPn-6iJUYk/edit?usp=sharing) and [hands-on](https://github.com/dgarrimar/teaching/wiki/Git-hands%E2%80%90on).
