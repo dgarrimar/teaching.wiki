@@ -11,13 +11,17 @@ Make sure your OS fulfills the following requisites:
 - Mac OS >= 10.14
 - Windows 10
 
-### Bash/Docker
+### Bash, Docker and Nextflow
 #### Linux and Mac
-The Bash shell is available on Linux and Mac OS. Read the documentation at Docker website to install [Docker for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/) or [Docker for Mac](https://docs.docker.com/docker-for-mac/install/).
-#### Windows
-_Option 1 (recommended):_ Install the Windows Subsystem for Linux (WSL 2). This allows to run a GNU/Linux environment, including most command-line tools, utilities, and applications, directly on Windows, without the overhead of a traditional virtual machine or dual-boot setup. Follow the instructions provided [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Then, install [Docker for Windows](https://docs.docker.com/docker-for-windows/install/). Make sure that the [Docker WSL 2 backend](https://docs.docker.com/docker-for-windows/wsl/) is active.
+The Bash shell is available on Linux and Mac OS. Read the documentation at Docker website to install [Docker for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/) or [Docker for Mac](https://docs.docker.com/docker-for-mac/install/). Follow these [steps](https://www.nextflow.io/index.html#GetStarted) to install Nextflow.
 
-_Option 2:_ Alternatively, you can use [VirtualBox](https://www.virtualbox.org/) or [VMware Workstation Player](https://www.vmware.com/es/products/workstation-player.html) to import this [virtual machine](https://public-docs.crg.es/rguigo/Data/dgarrido/ubuntu20withDocker.zip) with Ubuntu 20.04 and Docker pre-installed. Follow the instructions provided [here](https://public-docs.crg.es/rguigo/Data/dgarrido/instructionsUbuntuVMwithDocker.pdf).
+#### Windows
+_Option 1 (recommended):_ Install the Windows Subsystem for Linux (WSL 2). This allows to run a GNU/Linux environment, including most command-line tools, utilities, and applications, directly on Windows, without the overhead of a traditional virtual machine or dual-boot setup. Follow the instructions provided [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Then, install [Docker for Windows](https://docs.docker.com/docker-for-windows/install/) (make sure that the [Docker WSL 2 backend](https://docs.docker.com/docker-for-windows/wsl/) is active) and [Nextflow](https://www.nextflow.io/index.html#GetStarted).
+
+_Option 2:_ Alternatively, you can use [VirtualBox](https://www.virtualbox.org/) or [VMware Workstation Player](https://www.vmware.com/es/products/workstation-player.html) to import this [virtual machine](https://public-docs.crg.es/rguigo/Data/dgarrido/ubuntu20withDocker.zip) with Ubuntu 20.04 and both Docker and Nextflow pre-installed. Follow the instructions provided [here](https://public-docs.crg.es/rguigo/Data/dgarrido/instructionsUbuntuVMwithDocker.pdf).
+
+### Nextflow
+
 
 ## 1. Basics of Git and GitHub<a name="basics-of-git-and-github"></a><br>
 Git is a version control system that enables tracking changes in computer files and coordinating the work on these files among multiple collaborators. GitHub is a web-based hosting service for version control using Git. Learn the basics about them on our [slides](https://docs.google.com/presentation/d/1NSdcUfEMoIstWBQibAjilGwoFR3n82w6DtPn-6iJUYk/edit?usp=sharing) and [hands-on](https://github.com/dgarrimar/teaching/wiki/Git-hands%E2%80%90on).
