@@ -18,7 +18,7 @@ The Bash shell is available on Linux and Mac OS. Read the documentation at Docke
 #### Windows
 _Option 1 (highly recommended):_ Install the Windows Subsystem for Linux (WSL 2). This allows to run a GNU/Linux environment, including most command-line tools, utilities, and applications, directly on Windows, without the overhead of a traditional virtual machine or dual-boot setup. Follow the instructions provided [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Then, install [Docker for Windows](https://docs.docker.com/docker-for-windows/install/) (make sure that the [Docker WSL 2 backend](https://docs.docker.com/docker-for-windows/wsl/) is active) and [Nextflow](https://www.nextflow.io/index.html#GetStarted).
 
-_Option 2:_ Alternatively, you can use [VirtualBox](https://www.virtualbox.org/) or [VMware Workstation Player](https://www.vmware.com/es/products/workstation-player.html) to import this [virtual machine](https://public-docs.crg.es/rguigo/Data/dgarrido/ubuntu20withDocker.zip) with Ubuntu 20.04 and both Docker and Nextflow pre-installed. Follow the instructions provided [here](https://public-docs.crg.es/rguigo/Data/dgarrido/instructionsUbuntuVMwithDocker.pdf).
+_Option 2:_ Alternatively, you can use [VirtualBox](https://www.virtualbox.org/) or [VMware Workstation Player](https://www.vmware.com/es/products/workstation-player.html) to import this [virtual machine](https://public-docs.crg.es/rguigo/Data/dgarrido/ubuntu20withDocker.ova) with Ubuntu 20.04 and both Docker and Nextflow pre-installed. Follow the instructions provided [here](https://public-docs.crg.es/rguigo/Data/dgarrido/instructionsUbuntuVMwithDocker.pdf).
 
 ### Nextflow
 
