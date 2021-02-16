@@ -28,7 +28,7 @@ Git is a version control system that enables tracking changes in computer files 
 Docker is a software that performs operating-system-level virtualization _aka_ containerization. This is an advanced topic and we will only cover the most basic concepts and usage. You can find here our [slides](https://docs.google.com/presentation/d/1w9Qsndskr1ll0YxaWqTcK8a5Qm27CYT_jANipIbgQcg/edit?usp=sharing) and [hands-on](https://github.com/dgarrimar/teaching/wiki/Docker-hands‐on).
 
 ## 3. Basics of Nextflow<a name="basics-of-nextflow"></a><br>
-[Nextflow](https://www.nextflow.io) is a DSL that allows the adaptation of pipelines written in the most common scripting languages (e.g. bash, python, R) to build scalable and reproducible scientific workflows. It simplifies the implementation of complex parallel and reactive workflows on clouds and clusters. Rather than providing a comprehensive description of the Nextflow DSL and its functionality, we will just give a brief [overview]() on how to use it to run publicly available bioinformatics pipelines.
+[Nextflow](https://www.nextflow.io) is a DSL that allows the adaptation of pipelines written in the most common scripting languages (e.g. bash, python, R) to build scalable and reproducible scientific workflows. It simplifies the implementation of complex parallel and reactive workflows on clouds and clusters. Rather than providing a comprehensive description of the Nextflow DSL and its functionality, we will just give a brief [overview](https://docs.google.com/presentation/d/1mR5gh1L9OcLbcd6bCVavcwYXoRc_ouUUY9BQAeXTQyg/edit?usp=sharing) on how to use it to run publicly available bioinformatics pipelines.
 
 
 
