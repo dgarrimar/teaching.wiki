@@ -379,7 +379,7 @@ You can get a local copy of other people's public GitHub repositories using:
 git clone https://github.com/username/repo
 ```
 
-___Task 20:___ Clone `ggsashimi` repository from `guigolab`. 
+___Task 20:___ Clone the `ggsashimi` repository from `guigolab`. 
 
 
 ## 6. Exercises
