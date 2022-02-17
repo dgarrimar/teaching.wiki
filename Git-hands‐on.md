@@ -269,7 +269,7 @@ if args.motif:
 
 Add also a new `parser.add_argument` line below the existing one parsing the sequence argument:
 
-```
+```python
 parser.add_argument("-m", "--motif", type = str, required = False, help = "Motif")
 ```
 
