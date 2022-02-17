@@ -257,14 +257,14 @@ Imagine that you want to add new functionality to `seqClass.py`: you want it to 
 
 ___Task 12:___ Modify `seqClass.py` to add this new feature, by appending the following code to the end of the script:
 
-```
+```python
 if args.motif:
-  args.motif = args.motif.upper()
-  print(f'Motif search enabled: looking for motif "{args.motif}" in sequence "{args.seq}"... ', end = '')
-  if re.match(args.motif, args.seq):
-    print("FOUND")
-  else:
-    print("NOT FOUND")
+    args.motif = args.motif.upper()
+    print(f'Motif search enabled: looking for motif "{args.motif}" in sequence "{args.seq}"... ', end = '')
+    if re.match(args.motif, args.seq):
+        print("FOUND")
+    else:
+        print("NOT FOUND")
 ```
 
 Add also a new `parser.add_argument` line below the existing one parsing the sequence argument:
