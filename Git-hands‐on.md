@@ -392,4 +392,4 @@ ___Exercise 1:___
 - Stage and commit the changes on `master` in your local repository.
 - Push your commits on `master` to your GitHub repository. 
 - Stage, commit and push your changes in the `fix` branch to your GitHub repository. 
-- ___Extra:___ Together with a classmate, collaborate using Git and GitHub to create and modify a python script that computes, given a DNA or RNA sequence, the percentage of each nucleotide.
+- Together with a classmate, collaborate using Git and GitHub to create and modify a python script that computes, given a DNA or RNA sequence, the percentage of each nucleotide.
