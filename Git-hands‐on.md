@@ -347,7 +347,7 @@ Create an empty repository in your GitHub account named `git_HandsOn`. Make sure
 git remote add origin https://github.com/username/git_HandsOn
 git push -u origin master
 ```
-Notice you should substitute _username_ in the previous command with your actual user name. This step needs to be done only once. You will be prompted to introduce your GitHub username and password. When done, you will be able to see your repository at GitHub! 
+Notice you should substitute _username_ in the previous command with your actual user name. This step needs to be done only once. You will be prompted to introduce your GitHub username and a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) (you need to create one) as password. When done, you will be able to see your repository at GitHub! 
 
 ### git push
 
