@@ -261,7 +261,7 @@ ___Task 12:___ Modify `seqClass.py` to add this new feature, by appending the fo
 if args.motif:
     args.motif = args.motif.upper()
     print(f'Motif search enabled: looking for motif "{args.motif}" in sequence "{args.seq}"... ', end = '')
-    if re.match(args.motif, args.seq):
+    if re.search(args.motif, args.seq):
         print("FOUND")
     else:
         print("NOT FOUND")
