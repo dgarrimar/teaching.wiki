@@ -49,7 +49,7 @@ python seqClass.py -s UTUT
 # The sequence is DNA
 ```
 
-We will learn the basics of Git by using it to keep track of the changes done in this simple bash script. 
+We will learn the basics of Git by using it to keep track of the changes done in this simple python script. 
 
 ## 2. Basic Git workflow
 
