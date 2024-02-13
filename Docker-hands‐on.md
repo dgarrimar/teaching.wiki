@@ -185,4 +185,4 @@ ___Task 11:___ Search DockerHub for images with the keyword `ggsashimi`, and pul
 ## 6. Exercises
 
 ___Exercise 1:___
-- Build a Docker image for the `seqClass.py` script written during the [Git hands-on](https://github.com/dgarrimar/teaching/wiki/Git-hands%E2%80%90on). Make sure you can run the script within the corresponding Docker container __without the need to specify its path or its executor__ (i.e. `docker run <options> <image> seqClass.py <options>`). Name the image `seqclass` with no tag (i.e. `latest`). Upload the image to DockerHub. I should be able to pull and run your script in a container from your image.
+- Build a Docker image for the `seqClass.py` script written during the [Git hands-on](https://github.com/dgarrimar/teaching/wiki/Git-hands%E2%80%90on). Make sure you can run the script within the corresponding Docker container __without the need to specify its path or its executor__ (i.e. `docker run <options> <image> seqClass.py <options>`). Name the image `seqclass` with no tag (i.e. `latest`). Upload the image to DockerHub. I should be able to run your script in a container from your image.
