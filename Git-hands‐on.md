@@ -386,9 +386,9 @@ ___Task 20:___ Clone the `ggsashimi` repository from `guigolab`.
 
 ___Exercise 1:___ 
 - Make a new branch called `fix` and move to it.
-- Fix the `seqClass.py` script so that it is able to classify correctly any RNA or DNA sequence.
+- **Fix** the `seqClass.py` script so that it is able to classify correctly **any** RNA or DNA sequence.
 - Merge the `fix` branch back to `master`.
-- Make sure you add comments to explain your changes.
+- Make sure you **add comments** to explain your changes.
 - Stage and commit the changes on `master` in your local repository.
 - Push your commits on `master` to your GitHub repository. 
 - Stage, commit and push your changes in the `fix` branch to your GitHub repository. 
