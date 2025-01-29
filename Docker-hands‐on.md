@@ -55,9 +55,9 @@ ___Task 1:___ Write a Dockerfile with the content below. Substitute`you` and `yo
 FROM debian:stable
 
 # Add custom label
-LABEL maintainer "you <your_email>" \
-      version "0.1" \
-      description "your_description"
+LABEL maintainer="you <your_email>" \
+      version="0.1" \
+      description="your_description"
 
 # Install R (after apt-get update)
 RUN apt-get update && apt-get install -y r-base
